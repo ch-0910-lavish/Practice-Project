@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <!-- Important for responsive behavior -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cricket Pro Store - Premium Cricket Equipment</title>
 
@@ -17,10 +18,12 @@
         <div class="header-top">
             <div class="logo">
                 <img src="logo.png" alt="Cricket Pro Store Logo" class="logo-img">
-                Cricket Pro Store
+                <span>Cricket Pro Store</span>
             </div>
+
+            <!-- Simple mobile-friendly nav (stacks on small screens) -->
             <nav>
-                <ul>
+                <ul class="nav-links">
                     <li><a href="#home">Home</a></li>
                     <li><a href="#products">Shop</a></li>
                     <li><a href="#about">About</a></li>
@@ -36,232 +39,244 @@
 
     <!-- Hero Section -->
     <section class="hero" id="home">
-        <h1>🏏 Welcome to Cricket Pro Store</h1>
-        <p>Discover Premium Cricket Equipment for Champions</p>
-        <button class="hero-btn">Shop Now</button>
+        <div class="hero-content">
+            <h1>Welcome to Cricket Pro Store</h1>
+            <p>Discover premium cricket equipment for champions, from professional bats to complete kits.</p>
+            <button class="hero-btn">Shop Now</button>
+        </div>
     </section>
 
     <!-- Categories Section -->
-    <div class="container">
-        <h2 class="section-title">Shop by Category</h2>
-        <div class="categories">
-            <div class="category-card">
-                <h3>Bats</h3>
-            </div>
-            <div class="category-card">
-                <h3>Protective Gear</h3>
-            </div>
-            <div class="category-card">
-                <h3>Gloves</h3>
-            </div>
-            <div class="category-card">
-                <h3>Footwear</h3>
-            </div>
-            <div class="category-card">
-                <h3>Apparel</h3>
-            </div>
-            <div class="category-card">
-                <h3>Bags & Kits</h3>
-            </div>
-        </div>
-    </div>
-
-    <!-- Featured Products -->
-    <div class="container">
-        <h2 class="section-title" id="products">Featured Products</h2>
-        <div class="products-grid">
-
-            <!-- Product 1 -->
-            <div class="product-card">
-                <div class="product-image">
-                    <img src="Bat.jpg" alt="Premium Cricket Bat">
+    <main>
+        <section class="container">
+            <h2 class="section-title">Shop by Category</h2>
+            <div class="categories">
+                <div class="category-card">
+                    <h3>Bats</h3>
                 </div>
-                <div class="product-info">
-                    <div class="product-category">Bats</div>
-                    <h3 class="product-name">Premium Cricket Bat</h3>
-                    <p class="product-description">Professional grade bat made with premium willow.</p>
-                    <div class="rating">
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star-half-alt"></i>
-                        (245 reviews)
+                <div class="category-card">
+                    <h3>Protective Gear</h3>
+                </div>
+                <div class="category-card">
+                    <h3>Gloves</h3>
+                </div>
+                <div class="category-card">
+                    <h3>Footwear</h3>
+                </div>
+                <div class="category-card">
+                    <h3>Apparel</h3>
+                </div>
+                <div class="category-card">
+                    <h3>Bags &amp; Kits</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section class="container" id="products">
+            <h2 class="section-title">Featured Products</h2>
+            <div class="products-grid">
+
+                <!-- Product 1 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="Bat.jpg" alt="Premium Cricket Bat">
                     </div>
-                    <div class="product-footer">
-                        <div class="product-price">
-                            <span class="original">₹8,999</span>₹6,499
+                    <div class="product-info">
+                        <div class="product-category">Bats</div>
+                        <h3 class="product-name">Premium Cricket Bat</h3>
+                        <p class="product-description">Professional grade bat made with premium willow.</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span class="rating-count">(245 reviews)</span>
                         </div>
-                        <button class="add-to-cart-btn" onclick="addToCart()">Add to Cart</button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Product 2 -->
-            <div class="product-card">
-                <div class="product-image">
-                    <img src="Helmet.jpg" alt="Cricket Helmet">
-                </div>
-                <div class="product-info">
-                    <div class="product-category">Protective Gear</div>
-                    <h3 class="product-name">Cricket Helmet</h3>
-                    <p class="product-description">Safety certified helmet with premium padding.</p>
-                    <div class="rating">
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        (189 reviews)
-                    </div>
-                    <div class="product-footer">
-                        <div class="product-price">
-                            <span class="original">₹4,499</span>₹3,299
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="original">₹8,999</span>₹6,499
+                            </div>
+                            <button class="add-to-cart-btn" onclick="addToCart()">Add to Cart</button>
                         </div>
-                        <button class="add-to-cart-btn" onclick="addToCart()">Add to Cart</button>
                     </div>
-                </div>
-            </div>
+                </article>
 
-            <!-- Product 3 -->
-            <div class="product-card">
-                <div class="product-image">
-                    <img src="gloves.jpg" alt="Batting Gloves">
-                </div>
-                <div class="product-info">
-                    <div class="product-category">Gloves</div>
-                    <h3 class="product-name">Batting Gloves</h3>
-                    <p class="product-description">Lightweight gloves with superior grip.</p>
-                    <div class="rating">
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star-half-alt"></i>
-                        (156 reviews)
+                <!-- Product 2 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="Helmet.jpg" alt="Cricket Helmet">
                     </div>
-                    <div class="product-footer">
-                        <div class="product-price">
-                            <span class="original">₹1,999</span>₹1,299
+                    <div class="product-info">
+                        <div class="product-category">Protective Gear</div>
+                        <h3 class="product-name">Cricket Helmet</h3>
+                        <p class="product-description">Safety certified helmet with premium padding.</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="rating-count">(189 reviews)</span>
                         </div>
-                        <button class="add-to-cart-btn" onclick="addToCart()">Add to Cart</button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Product 4 -->
-            <div class="product-card">
-                <div class="product-image">
-                    <img src="shoes.jpg" alt="Cricket Shoes">
-                </div>
-                <div class="product-info">
-                    <div class="product-category">Footwear</div>
-                    <h3 class="product-name">Cricket Shoes</h3>
-                    <p class="product-description">Durable shoes with excellent traction.</p>
-                    <div class="rating">
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        (213 reviews)
-                    </div>
-                    <div class="product-footer">
-                        <div class="product-price">
-                            <span class="original">₹3,999</span>₹2,799
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="original">₹4,499</span>₹3,299
+                            </div>
+                            <button class="add-to-cart-btn" onclick="addToCart()">Add to Cart</button>
                         </div>
-                        <button class="add-to-cart-btn" onclick="addToCart()">Add to Cart</button>
                     </div>
-                </div>
-            </div>
+                </article>
 
-            <!-- Product 5 -->
-            <div class="product-card">
-                <div class="product-image">
-                    <img src="jersey.jpg" alt="Cricket Jersey">
-                </div>
-                <div class="product-info">
-                    <div class="product-category">Apparel</div>
-                    <h3 class="product-name">Cricket Jersey</h3>
-                    <p class="product-description">Breathable and comfortable sports jersey.</p>
-                    <div class="rating">
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star-half-alt"></i>
-                        (178 reviews)
+                <!-- Product 3 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="gloves.jpg" alt="Batting Gloves">
                     </div>
-                    <div class="product-footer">
-                        <div class="product-price">
-                            <span class="original">₹1,499</span>₹999
+                    <div class="product-info">
+                        <div class="product-category">Gloves</div>
+                        <h3 class="product-name">Batting Gloves</h3>
+                        <p class="product-description">Lightweight gloves with superior grip.</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span class="rating-count">(156 reviews)</span>
                         </div>
-                        <button class="add-to-cart-btn" onclick="addToCart()">Add to Cart</button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Product 6 -->
-            <div class="product-card">
-                <div class="product-image">
-                    <img src="kitbag.jpg" alt="Cricket Kit Bag">
-                </div>
-                <div class="product-info">
-                    <div class="product-category">Bags & Kits</div>
-                    <h3 class="product-name">Cricket Kit Bag</h3>
-                    <p class="product-description">Spacious bag for all your cricket equipment.</p>
-                    <div class="rating">
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        (267 reviews)
-                    </div>
-                    <div class="product-footer">
-                        <div class="product-price">
-                            <span class="original">₹2,999</span>₹1,999
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="original">₹1,999</span>₹1,299
+                            </div>
+                            <button class="add-to-cart-btn" onclick="addToCart()">Add to Cart</button>
                         </div>
-                        <button class="add-to-cart-btn" onclick="addToCart()">Add to Cart</button>
                     </div>
-                </div>
-            </div>
+                </article>
 
-            <!-- Product 7 -->
-            <div class="product-card">
-                <div class="product-image">
-                    <img src="pads.jpg" alt="Cricket Pads">
-                </div>
-                <div class="product-info">
-                    <div class="product-category">Protective Gear</div>
-                    <h3 class="product-name">Batting Pads</h3>
-                    <p class="product-description">Lightweight, high-impact resistant batting pads.</p>
-                    <div class="rating">
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star-half-alt"></i>
-                        (132 reviews)
+                <!-- Product 4 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="shoes.jpg" alt="Cricket Shoes">
                     </div>
-                    <div class="product-footer">
-                        <div class="product-price">
-                            <span class="original">₹3,499</span>₹2,799
+                    <div class="product-info">
+                        <div class="product-category">Footwear</div>
+                        <h3 class="product-name">Cricket Shoes</h3>
+                        <p class="product-description">Durable shoes with excellent traction.</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="rating-count">(213 reviews)</span>
                         </div>
-                        <button class="add-to-cart-btn" onclick="addToCart()">Add to Cart</button>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="original">₹3,999</span>₹2,799
+                            </div>
+                            <button class="add-to-cart-btn" onclick="addToCart()">Add to Cart</button>
+                        </div>
                     </div>
-                </div>
+                </article>
+
+                <!-- Product 5 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="jersey.jpg" alt="Cricket Jersey">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Apparel</div>
+                        <h3 class="product-name">Cricket Jersey</h3>
+                        <p class="product-description">Breathable and comfortable sports jersey.</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span class="rating-count">(178 reviews)</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="original">₹1,499</span>₹999
+                            </div>
+                            <button class="add-to-cart-btn" onclick="addToCart()">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 6 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="kitbag.jpg" alt="Cricket Kit Bag">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Bags &amp; Kits</div>
+                        <h3 class="product-name">Cricket Kit Bag</h3>
+                        <p class="product-description">Spacious bag for all your cricket equipment.</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="rating-count">(267 reviews)</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="original">₹2,999</span>₹1,999
+                            </div>
+                            <button class="add-to-cart-btn" onclick="addToCart()">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 7 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="pads.jpg" alt="Batting Pads">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Protective Gear</div>
+                        <h3 class="product-name">Batting Pads</h3>
+                        <p class="product-description">Lightweight, high-impact resistant batting pads.</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span class="rating-count">(132 reviews)</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="original">₹3,499</span>₹2,799
+                            </div>
+                            <button class="add-to-cart-btn" onclick="addToCart()">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+
             </div>
+        </section>
 
-        </div>
-    </div>
+        <!-- Special Offer Banner -->
+        <section class="special-offer">
+            <h2>🎉 Mega Sale This Week</h2>
+            <p>Get up to 40% off on selected items.</p>
+            <div class="discount-badge">Limited Time Offer</div>
+        </section>
 
-    <!-- Special Offer Banner -->
-    <div class="special-offer">
-        <h2>🎉 Mega Sale This Week</h2>
-        <p>Get up to 40% off on selected items</p>
-        <div class="discount-badge">Limited Time Offer</div>
-    </div>
+        <!-- About Section (for #about link) -->
+        <section class="container" id="about">
+            <h2 class="section-title">About Cricket Pro Store</h2>
+            <p class="about-text">
+                Cricket Pro Store is your one-stop shop for premium cricket equipment, delivering quality products at affordable prices for players of all levels.
+            </p>
+        </section>
+    </main>
 
     <!-- Footer -->
     <footer id="contact">
@@ -276,14 +291,14 @@
                     <li><a href="#home">Home</a></li>
                     <li><a href="#products">Shop</a></li>
                     <li><a href="#about">About</a></li>
-                    <li><a href="#contact Us">Contact</a></li>
+                    <li><a href="#contact">Contact</a></li>
                 </ul>
             </div>
             <div class="footer-section">
                 <h3>Customer Service</h3>
                 <ul>
                     <li><a href="#">Shipping Policy</a></li>
-                    <li><a href="#">Returns & Exchanges</a></li>
+                    <li><a href="#">Returns &amp; Exchanges</a></li>
                     <li><a href="#">FAQ</a></li>
                     <li><a href="#">Track Order</a></li>
                 </ul>
@@ -309,17 +324,18 @@
     <script>
         function addToCart() {
             const cartCount = document.querySelector('.cart-count');
-            let count = parseInt(cartCount.textContent);
-            count++;
-            cartCount.textContent = count;
+            let count = parseInt(cartCount.textContent) || 0;
+            cartCount.textContent = count + 1;
             alert('Product added to cart!');
         }
 
         // Smooth scroll for navigation links
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href === '#') return;
                 e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
+                const target = document.querySelector(href);
                 if (target) {
                     target.scrollIntoView({ behavior: 'smooth' });
                 }
